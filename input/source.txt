@@ -1,0 +1,6 @@
+int main() {
+    int x = 5;
+    float y = 2.5;
+    char z = 'a';
+    return 0;
+}
